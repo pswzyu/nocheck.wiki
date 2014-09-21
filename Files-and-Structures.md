@@ -10,4 +10,4 @@ The actions are dispatched to a processing unit. The units are located inside mo
 Another component we have is the program that can fetch the status of a case id from the official website. This crawler is written in javascript and runs on phantom platform. phantom is simply a 'headless browser' which does not have any GUI. However, we can write code to control it to enter a website and emulate user input programmatically.
 
 # Synchronize with checkee.info
-We currently have a script to crawl and fetch the data from checkee.info and insert them into our database.
+We currently have a script 'sync.php' to crawl and fetch the data from checkee.info and insert them into our database.
