@@ -7,6 +7,7 @@ We are now using MySQL. Install MySQL and create a new database called 'nocheck'
 $config_database_username = "root";
 $config_database_password = "123qwe";
 ```
+For now, since we are using git for collaboration. The config/config.php should contain the main config and all the config variables. Since some of the config value varies between different machine, I added another file called config/config.private.php. This php file is ignored by git. And variables set in this file override the value in config.php. 
 
 # Apache2
 We need to change config file to enable rewrite
