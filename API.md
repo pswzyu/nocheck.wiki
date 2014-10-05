@@ -65,10 +65,23 @@ Reply JSON data:
 ```
 ```
 ## Create a new case
-Request URI:
+Request Method: POST  Request URI:
 ```
-http://issuemyvisa.today/api/v1/view/all/<entries_per_page>/<page_number>
+http://issuemyvisa.today/api/v1/cases/add
 ```
 Reply JSON data:
 ```
+Failure: id is -1 indicates insert failed. error can have multiple reasons.
+ {   "id":"-1",
+     "error":
+          {
+              "dos_id":"Please fill in Case ID!",
+              "email":"Please use a valid email address!"
+          }
+}
+
+Succeed: id is the id of the new case added
+{
+id: "16685"
+}
 ```
