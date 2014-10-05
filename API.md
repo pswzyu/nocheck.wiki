@@ -69,6 +69,27 @@ Request Method: POST  Request URI:
 ```
 http://issuemyvisa.today/api/v1/cases/add
 ```
+Form content names:
+
+| Form Label    | Field Name |    Requirement    |   Comment  |
+| ------------- |:------|:-------|:-----|
+| DOS Case ID   | dos_id     |  Not NULL | The Case ID on ds-160 / the case id that is used on ceac |
+| Email         | email      |  valid email address |  Email |
+| First Name | firstname     |    | |
+| Last Name | lastname      |   | |
+| Visa Type | visatype     |  required |  refer to /common/types.php |
+| Visa Entry |visaentry     | required  |  refer to /common/types.php |
+| US Consulate | consulate     | required  | refer to /common/types.php |
+| Years In USA | yearsinusa    |   |  |
+| Citizenship | citizenship    |   |  |
+| University(College) | university     |   | |
+| Degree | degree     |   | refer to /common/types.php |
+| Major | major     |   |  |
+| Employer | employer     |   |  |
+| Job Title | jobtitle    |    |  |
+| Apply Date | applydate     | Required, format like 2014-10-02  |  |
+| Note       | note     | | |
+
 Reply JSON data:
 ```
 Failure: id is -1 indicates insert failed. error can have multiple reasons.
