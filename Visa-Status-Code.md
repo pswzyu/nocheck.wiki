@@ -1,3 +1,5 @@
+code number less then 100 are the status representing the ceac process case status. 100 is not defined and should not be used in the future either. Code number larger than 100 are the user operation or manual operation code
+
 | status | comment | code |
 |---|---|---|
 | No Status | just created the ds160 form | 5 |
